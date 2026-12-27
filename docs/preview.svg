@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="700" viewBox="0 0 1240 700" role="img" aria-labelledby="title desc">
+<title id="title">WuWa Screen Translator — демонстрационный макет</title>
+<desc id="desc">Вымышленная сцена, выбранная область английского текста и отдельный русский перевод над ней. Не игровой снимок.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1825"/><stop offset="1" stop-color="#152B3D"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#244255"/><stop offset="1" stop-color="#567D81"/></linearGradient>
+ <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#355B61"/><stop offset="1" stop-color="#183A40"/></linearGradient>
+</defs>
+<rect width="1240" height="700" rx="28" fill="url(#bg)"/>
+<circle cx="1120" cy="90" r="220" fill="#40D9B3" opacity=".025"/>
+<path d="M47 36h48l15 15-15 15H47z" fill="#55D9B8"/><path d="M63 44h15v14H63z" fill="#142B37"/><text x="128" y="58" fill="#EFF6F9" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">WUWA SCREEN TRANSLATOR</text>
+<text x="48" y="98" fill="#A4B7C7" font-family="Segoe UI,Arial,sans-serif" font-size="18">Английские субтитры → русский текст поверх экрана</text>
+<rect x="958" y="38" width="235" height="38" rx="19" fill="#183B42" stroke="#52D5B3"/>
+<circle cx="982" cy="57" r="6" fill="#52D5B3"/>
+<text x="999" y="63" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#B9FBE8">ИЛЛЮСТРАЦИЯ</text>
+<!-- abstract fictional scene -->
+<rect x="48" y="142" width="773" height="455" rx="18" fill="#0B151D" stroke="#4F6877"/>
+<clipPath id="sceneClip"><rect x="59" y="153" width="751" height="394" rx="10"/></clipPath>
+<g clip-path="url(#sceneClip)">
+<rect x="59" y="153" width="751" height="394" fill="url(#sky)"/>
+<circle cx="667" cy="224" r="55" fill="#FFE3AC" opacity=".82"/>
+<path d="M59 363L180 219 302 370 400 255 538 381 674 298 810 398V547H59Z" fill="#52747A"/>
+<path d="M59 410L152 370 281 417 415 331 548 407 669 366 810 431V547H59Z" fill="url(#mount)"/>
+<path d="M59 454Q211 409 410 461Q640 419 810 468V547H59Z" fill="#1E3039"/>
+<!-- a fictional lamp silhouette, not any game asset -->
+<path d="M399 493v-98m-29 1h58m-40-8 12-36 12 36z" stroke="#B6CFCA" stroke-width="7" stroke-linecap="round" fill="none"/>
+<rect x="379" y="393" width="40" height="48" rx="7" fill="#EFD58F"/>
+<path d="M369 441h60" stroke="#BCD6D0" stroke-width="6" stroke-linecap="round"/>
+<!-- Russian output separate from capture -->
+<rect x="102" y="169" width="664" height="58" rx="13" fill="#0C2029" stroke="#5FE4BD" stroke-width="2"/>
+<text x="434" y="207" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">Поверните синюю ручку фонаря.</text>
+<!-- selected English source -->
+<rect x="151" y="478" width="568" height="49" rx="8" fill="#0C161D" fill-opacity=".92" stroke="#59DCBE" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="435" y="508" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#FFFFFF">Turn the blue knob on the lantern.</text>
+</g>
+<text x="72" y="577" fill="#A4B7C7" font-family="Segoe UI,Arial,sans-serif" font-size="15">Вымышленная сцена и реплика • зелёная рамка — область OCR</text>
+<!-- controls / architecture card -->
+<rect x="843" y="142" width="349" height="455" rx="18" fill="#192C3A" stroke="#3B5262"/>
+<text x="869" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#EFF6F9">ИСТОЧНИКИ ПЕРЕВОДА</text>
+<rect x="866" y="205" width="305" height="72" rx="10" fill="#223C49"/>
+<circle cx="890" cy="227" r="7" fill="#55D9B8"/><text x="910" y="234" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#E9F7F9">Своя локальная база</text>
+<text x="882" y="257" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#B5C9D1">Приоритет • без сети</text>
+<rect x="866" y="287" width="305" height="72" rx="10" fill="#223643"/>
+<circle cx="890" cy="309" r="7" fill="none" stroke="#AEC4D0" stroke-width="2"/><text x="910" y="316" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#E9F7F9">Локальный Ollama</text>
+<text x="882" y="339" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#B5C9D1">Опционально</text>
+<rect x="866" y="369" width="305" height="72" rx="10" fill="#223643"/>
+<circle cx="890" cy="391" r="7" fill="none" stroke="#AEC4D0" stroke-width="2"/><text x="910" y="398" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#E9F7F9">Google (эксперимент)</text>
+<text x="882" y="421" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#B5C9D1">Только с разрешения</text>
+<path d="M867 464h300" stroke="#476170"/>
+<text x="869" y="490" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#55D9B8">ГОРЯЧИЕ КЛАВИШИ</text>
+<text x="869" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#E9F7F9">CTRL + SHIFT + Z</text>
+<text x="1045" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#B5C9D1">Пауза</text>
+<text x="869" y="544" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#E9F7F9">CTRL + SHIFT + X</text>
+<text x="1045" y="544" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#B5C9D1">Область</text>
+<text x="48" y="653" fill="#8EA6B7" font-family="Segoe UI,Arial,sans-serif" font-size="18">Windows OCR  ·  Выделение области  ·  Чистый русский оверлей  ·  Не модифицирует игру</text>
+</svg>
